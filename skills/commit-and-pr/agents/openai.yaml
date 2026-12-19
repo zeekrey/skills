@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commit and PR"
+  short_description: "Create short past-tense commits and structured pull requests"
+  default_prompt: "Use $commit-and-pr to commit these changes or file a pull request."
